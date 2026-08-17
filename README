@@ -1,27 +1,172 @@
-Hola
+<div align="center">
 
-Soy Edgar Abraham Gutierrez
+# Edgar Abraham Gutierrez Venegas
 
-Full Stack Developer
+### Junior Software Engineer · Full-Stack Developer
 
-Next.js
+Building modern web applications with a focus on clean architecture, user experience and real-world business solutions.
 
-React
+[Portfolio](https://github.com/EdgarVenegasDev/portfolio) ·
+[LinkedIn](https://www.linkedin.com/in/edgar-abraham-gutierrez-venegas-578372304/)
 
-TypeScript
+</div>
 
-PHP
+---
 
-Node.js
+## About Me
 
-MySQL
+I'm a Junior Software Engineer and Full-Stack Developer based in Los Cabos, Baja California Sur, Mexico.
 
-Actualmente trabajando en:
+I enjoy building complete web applications, from responsive interfaces and booking systems to backend logic, databases and third-party integrations.
 
-• Cabo101 
+I'm particularly interested in:
 
-• CaboBay
+- Full-Stack Web Development
+- Software Architecture
+- Databases
+- Cloud & Deployment
+- Payment Integrations
+- Building production-ready applications
 
-• Portfolio
+Currently focused on growing as a software engineer and working on real-world web projects.
 
-• Aprendiendo AWS
+---
+
+## Tech Stack
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Tools & Integrations
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00AEEF?style=for-the-badge&logo=mercadopago&logoColor=white)
+
+---
+
+# Featured Projects
+
+## Cabo 101 Transportation
+
+A modern transportation booking platform developed for a private transportation company in Los Cabos.
+
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Node.js · Google Maps · Mercado Pago
+
+**Key work:**
+
+- Developed the booking experience
+- Implemented vehicle and trip selection
+- Integrated Google Maps for pickup and destination selection
+- Implemented online payments with Mercado Pago
+- Built responsive interfaces
+- Developed API routes and booking logic
+
+🌐 https://cabo101.com.mx
+
+> Source code is private because this is a client project.
+
+---
+
+## Cabo Bay Transportation
+
+A complete transportation reservation platform developed from scratch for a private transportation company in Los Cabos.
+
+**Technologies:** PHP · MySQL · JavaScript · Tailwind CSS · HTML5 · CSS3 · PHPMailer
+
+**Key work:**
+
+- Built the customer reservation system
+- Developed the administration dashboard
+- Implemented dynamic destination pricing
+- Created reservation management functionality
+- Developed a gallery content management system
+- Implemented email notifications
+- Integrated online payment processing
+
+🌐 https://cabo-bay.com
+
+> Source code is private because this is a client project.
+
+---
+
+## Personal Portfolio
+
+My personal developer portfolio showcasing my projects, experience and technical skills.
+
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Node.js
+
+The project also includes a production deployment workflow and cloud infrastructure.
+
+🔗 [View Repository](https://github.com/EdgarVenegasDev/portfolio)
+
+---
+
+# Development Focus
+
+```text
+Frontend
+  ├── React
+  ├── Next.js
+  ├── TypeScript
+  └── Tailwind CSS
+
+Backend
+  ├── Node.js
+  ├── PHP
+  └── API Development
+
+Databases
+  ├── MySQL
+  └── PostgreSQL
+
+Integrations
+  ├── Google Maps
+  └── Mercado Pago
+
+Engineering
+  ├── Git & GitHub
+  ├── Authentication
+  ├── Database Design
+  └── Production Applications
+```
+
+---
+
+# What I Bring
+
+- Experience developing real-world applications for businesses
+- Full-stack development experience
+- Strong interest in software architecture and databases
+- Experience integrating external APIs and payment platforms
+- Focus on responsive and user-friendly interfaces
+- Experience taking applications from development to production
+
+---
+
+# Let's Connect
+
+I'm currently open to opportunities where I can continue developing my skills as a Software Engineer and contribute to real-world products.
+
+📍 Los Cabos, Baja California Sur, Mexico
+
+🔗 **LinkedIn:**  
+https://www.linkedin.com/in/edgar-abraham-gutierrez-venegas-578372304/
+
+💻 **Portfolio:**  
+https://github.com/EdgarVenegasDev/portfolio
